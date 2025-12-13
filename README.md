@@ -1,7 +1,7 @@
 <h1 align="center">I'm Muhammad Bilal</h1>
 <h3 align="center">A CS Junior from Pakistan. I am very passionate about DevOps and Software Development.</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=codelab66" alt="codelab66" /></a> </p>
+<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=codelab66" alt="codelab66" /></a> </p> -->
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
