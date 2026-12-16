@@ -12,7 +12,7 @@
 
 <a href="https://git.io/typing-svg">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=800&lines=Computer+Science+Student+%40+ITU+Lahore;Exploring+DevOps+%26+Cloud+Engineering;Learning+Linux%2C+Networking+%26+CI%2FCD;Building+Reliable+Software+Systems;Always+Learning.+Always+Building."
+    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=800&lines=Computer+Science+Student+%40+ITU+Lahore;Exploring+DevOps+%26+Cloud+Engineering;Linux%2C+AWS%2C+Networking+%26+CI%2FCD;Building+Reliable+Software+Systems;Always+Learning.+Always+Building."
     alt="Animated introduction"
   />
 </a>
